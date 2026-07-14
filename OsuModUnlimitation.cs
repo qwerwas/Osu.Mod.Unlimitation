@@ -46,7 +46,7 @@ namespace osu.Game.Rulesets.Osu.Mods
         {
             Precision = 0.1f,
             MinValue = -10000,
-            MaxValue = 11.4f,
+            MaxValue = 12.0f,
             ReadCurrentFromDifficulty = diff => diff.CircleSize,
         };
 
